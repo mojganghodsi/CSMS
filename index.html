@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0b3d3a" />
+  <title>ساردینیا در ۵ روز | برنامه و رتبه‌بندی اکتیویتی‌ها</title>
+  <meta name="description" content="برنامه ۵ روزه ساردینیا با مقایسه و امتیازدهی اکتیویتی‌های Viator و GetYourGuide" />
+  <link rel="preconnect" href="https://unpkg.com" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <nav>
+        <div class="brand">SARDEGNA 05<small>برنامه سفر هوشمند برای دو نفر</small></div>
+        <div class="navlinks"><a href="#plan">برنامه ۵ روزه</a><a href="#activities">اکتیویتی‌ها</a><a href="#budget">بودجه</a><a href="#sources">منابع</a></div>
+      </nav>
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">نسخه پژوهش‌شده • به‌روزرسانی ژوئیه ۲۰۲۶</span>
+          <h1>ساردینیا،<br>بدون دویدن.</h1>
+          <p class="lead">یک برنامه ۵روزه متعادل در جنوب جزیره: آب‌های فیروزه‌ای، قایق، غذای ساردنی، تاریخ نوراژیک و زمان کافی برای نفس‌کشیدن.</p>
+          <div class="hero-actions"><a class="btn btn-primary" href="#plan">دیدن برنامه پیشنهادی</a><a class="btn btn-ghost" href="#activities">مقایسه ۳۰+ اکتیویتی</a></div>
+        </div>
+        <div class="island-card" aria-hidden="true">
+          <svg viewBox="0 0 360 520" fill="none">
+            <path d="M205 18c-30 11-47 40-55 70-8 29-28 48-45 72-25 35-28 78-18 118 7 29 2 53-9 80-10 25-14 53-5 79 9 26 31 50 60 55 31 6 61-9 82-31 18-19 30-43 43-66 14-25 37-46 43-75 7-35-9-66-28-94-17-25-22-51-18-81 5-35-6-69-31-94-5-5-11-10-19-13z" fill="#f4d18d" stroke="rgba(255,255,255,.75)" stroke-width="4"/>
+            <path d="M110 285c35-8 70-4 102 9M135 170c24 4 47 15 65 32M126 390c30-2 58 8 80 28" stroke="#0b6e69" stroke-width="7" stroke-linecap="round" opacity=".7"/>
+            <circle cx="114" cy="397" r="10" fill="#dc7d5d"/><circle cx="204" cy="248" r="10" fill="#dc7d5d"/><circle cx="224" cy="100" r="10" fill="#dc7d5d"/>
+          </svg>
+          <div class="float-note n1">۵ روز • یک بیس</div><div class="float-note n2">ریتم: متعادل</div><div class="float-note n3">انتخاب اصلی: جنوب</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap assumption">
+      <div><strong>فرض پایه برنامه</strong><span>ورود از Cagliari، اقامت ثابت در Cagliari، ماشین اجاره‌ای، دو نفر، فصل گرم</span></div>
+      <div class="kpi"><b>۳۴</b><span>اکتیویتی بررسی‌شده</span></div>
+      <div class="kpi"><b>۲</b><span>پلتفرم مقایسه‌شده</span></div>
+      <div class="kpi"><b>۵</b><span>روز بدون جابه‌جایی هتل</span></div>
+    </div>
+
+    <section id="criteria">
+      <div class="wrap">
+        <div class="section-head"><h2>مدل امتیازدهی</h2><p>امتیاز نهایی فقط «ستاره» نیست. تعداد نظرها، ارزش واقعی، فشار فیزیکی و منطقی‌بودن مسیر در یک سفر کوتاه هم وارد محاسبه شده‌اند.</p></div>
+        <div class="criteria">
+          <div class="criterion"><b>۲۵</b><strong>کیفیت تجربه</strong><span>زیبایی، خاص‌بودن و احتمال تبدیل‌شدن به هایلایت سفر</span></div>
+          <div class="criterion"><b>۲۰</b><strong>اعتماد به نظرات</strong><span>ترکیب امتیاز و حجم review؛ نه صرفاً عدد ستاره</span></div>
+          <div class="criterion"><b>۲۰</b><strong>ارزش خرید</strong><span>قیمت، مدت، تجهیزات، غذا و هزینه‌های پنهان</span></div>
+          <div class="criterion"><b>۱۵</b><strong>راحتی</strong><span>فشار فیزیکی، سایه، سرویس، اندازه گروه و زمان استراحت</span></div>
+          <div class="criterion"><b>۱۵</b><strong>فیت با ۵ روز</strong><span>زمان انتقال، تداخل با روزهای دیگر و بازده زمانی</span></div>
+          <div class="criterion"><b>۵</b><strong>انعطاف</strong><span>کنسلی رایگان و امکان جایگزینی در باد یا باران</span></div>
+        </div>
+        <div class="notice">قیمت‌ها «از» هستند و با تاریخ، ارز، ظرفیت و گزینه انتخابی تغییر می‌کنند. برای رزرو نهایی، همان روز قیمت و شرایط کنسلی را دوباره بررسی کنید.</div>
+      </div>
+    </section>
+
+    <section id="plan">
+      <div class="wrap">
+        <div class="section-head"><h2>برنامه پیشنهادی ۵ روزه</h2><p>برای پنج روز، تقسیم جزیره بین شمال و جنوب معمولاً تصمیم ضعیفی است: ساعت‌های زیادی در جاده می‌سوزد. برنامه اصلی عمداً روی جنوب متمرکز است.</p></div>
+        <div class="itinerary-tabs"><button class="tab active" data-plan="south">پیشنهاد اصلی: جنوب</button><button class="tab" data-plan="north">جایگزین: شمال و شرق</button></div>
+        <div class="days plan-set" data-plan-set="south">
+          <article class="day" data-day="01"><span class="theme">آشنایی آرام</span><h3>کالیاری و مزه‌های محلی</h3><div class="timeline"><div class="slot"><time>بعدازظهر</time><b>Castello، Bastione و محله Marina</b></div><div class="slot"><time>غروب</time><b>Vintage Tour یا E-bike شهری</b></div><div class="slot"><time>شب</time><b>Food Tour کامل ساردنی</b></div></div><footer>ریتم سبک • بدون ماشین بعد از چک‌این</footer></article>
+          <article class="day" data-day="02"><span class="theme">ساحل غربی</span><h3>Chia و Tuerredda</h3><div class="timeline"><div class="slot"><time>۰۸:۳۰</time><b>حرکت از Cagliari</b></div><div class="slot"><time>صبح</time><b>۴×۴ و ویوپوینت‌ها یا تور ساحلی</b></div><div class="slot"><time>ظهر تا عصر</time><b>Tuerredda + Su Giudeu، شنا و استراحت</b></div></div><footer>بهترین روز برای 4×4 • ضدآفتاب و آب زیاد</footer></article>
+          <article class="day" data-day="03"><span class="theme">آب فیروزه‌ای</span><h3>Villasimius و Capo Carbonara</h3><div class="timeline"><div class="slot"><time>صبح</time><b>Dinghy / Snorkeling در Isola dei Cavoli</b></div><div class="slot"><time>ناهار</time><b>Villasimius town یا مارینا</b></div><div class="slot"><time>عصر</time><b>Porto Giunco و تالاب فلامینگوها</b></div></div><footer>بهتر از تور ساحلِ صرف؛ دریا را از قایق ببینید</footer></article>
+          <article class="day" data-day="04"><span class="theme">تاریخ و مزه</span><h3>Su Nuraxi و شراب</h3><div class="timeline"><div class="slot"><time>صبح</time><b>سایت UNESCO در Barumini</b></div><div class="slot"><time>بعدازظهر</time><b>بازگشت و استراحت</b></div><div class="slot"><time>غروب</time><b>Winery tasting یا کلاس پاستا</b></div></div><footer>روز جایگزین مناسب برای هوای بادی</footer></article>
+          <article class="day" data-day="05"><span class="theme">پایان نرم</span><h3>Sella del Diavolo از دریا</h3><div class="timeline"><div class="slot"><time>صبح</time><b>Boat Tour سه‌ساعته و چهار توقف شنا</b></div><div class="slot"><time>بعدازظهر</time><b>Poetto، دوش و ناهار دیرهنگام</b></div><div class="slot"><time>غروب</time><b>Molentargius یا aperitivo پایانی</b></div></div><footer>نزدیک شهر و مناسب روز پروازِ دیرهنگام</footer></article>
+        </div>
+        <div class="days plan-set hidden" data-plan-set="north">
+          <article class="day" data-day="01"><span class="theme">Olbia</span><h3>ورود و Costa Smeralda</h3><div class="timeline"><div class="slot"><time>بعدازظهر</time><b>Olbia old town</b></div><div class="slot"><time>غروب</time><b>Porto Cervo یا San Pantaleo</b></div></div><footer>بیس پیشنهادی: Olbia یا Palau</footer></article>
+          <article class="day" data-day="02"><span class="theme">هایلایت شمال</span><h3>La Maddalena</h3><div class="timeline"><div class="slot"><time>تمام‌روز</time><b>Catamaran کوچک با ناهار</b></div><div class="slot"><time>شب</time><b>شام سبک در Palau</b></div></div><footer>قایق کوچک از کشتی جمعی بهتر است</footer></article>
+          <article class="day" data-day="03"><span class="theme">حیات دریایی</span><h3>Golfo Aranci و دلفین‌ها</h3><div class="timeline"><div class="slot"><time>صبح</time><b>Kayak یا eco boat</b></div><div class="slot"><time>عصر</time><b>Cala Moresca</b></div></div><footer>فعالیت نیم‌روزه و قابل ترکیب</footer></article>
+          <article class="day" data-day="04"><span class="theme">شرق</span><h3>Tavolara</h3><div class="timeline"><div class="slot"><time>تمام‌روز</time><b>Dinghy grand tour</b></div><div class="slot"><time>غروب</time><b>San Teodoro</b></div></div><footer>برای آب آرام، صبح زودتر بهتر است</footer></article>
+          <article class="day" data-day="05"><span class="theme">روز باز</span><h3>ساحل یا شراب</h3><div class="timeline"><div class="slot"><time>صبح</time><b>Capriccioli / Liscia Ruja</b></div><div class="slot"><time>عصر</time><b>Winery یا استراحت</b></div></div><footer>بافر برای باد و لغو قایق</footer></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="activities">
+      <div class="wrap">
+        <div class="section-head"><h2>اکتیویتی‌ها، قابل فیلتر و مقایسه</h2><p>«ذخیره» در مرورگر شما نگه داشته می‌شود. امتیازها برای برنامه جنوب محاسبه شده‌اند؛ فعالیت‌های شمالی ممکن است عالی باشند اما برای این مسیر امتیاز لجستیک پایین‌تری دارند.</p></div>
+        <div class="planner-grid">
+          <div class="panel">
+            <div class="controls">
+              <input id="search" type="search" placeholder="جست‌وجو: قایق، غذا، تاریخ…" />
+              <select id="region"><option value="all">همه مناطق</option><option>جنوب</option><option>شمال</option><option>شرق</option><option>غرب</option></select>
+              <select id="source"><option value="all">هر دو پلتفرم</option><option>Viator</option><option>GetYourGuide</option></select>
+              <select id="sort"><option value="score">بالاترین امتیاز</option><option value="reviews">بیشترین نظر</option><option value="price">کمترین قیمت</option></select>
+            </div>
+            <div id="activityList" class="activity-list"></div>
+          </div>
+          <aside class="panel"><div id="map"></div><p class="map-note">نشانگرها محل شروع تقریبی فعالیت‌ها هستند، نه نقطه دقیق ملاقات. لینک رزرو را برای meeting point نهایی باز کنید.</p><div id="favSummary" class="notice">هنوز فعالیتی ذخیره نشده است.</div></aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="budget">
+      <div class="wrap">
+        <div class="section-head"><h2>بودجه واقع‌بینانه برای دو نفر</h2><p>این بازه به‌جای عدد ساختگی دقیق، برای تصمیم‌گیری طراحی شده است. هتل و پرواز عمداً جدا هستند چون تاریخ سفر مشخص نیست.</p></div>
+        <div class="budget">
+          <div class="budget-card"><b>€660–900</b><strong>اکتیویتی‌ها</strong><span>برای دو نفر، با ۴ تا ۵ رزرو پولی</span></div>
+          <div class="budget-card"><b>€250–420</b><strong>ماشین + سوخت</strong><span>۵ روز؛ بسته به بیمه و فصل</span></div>
+          <div class="budget-card"><b>€450–700</b><strong>غذا و نوشیدنی</strong><span>ترکیب رستوران و وعده سبک</span></div>
+          <div class="budget-card"><b>€1,360–2,020</b><strong>جمع بدون هتل و پرواز</strong><span>دو نفر؛ با حاشیه هزینه‌های کوچک</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-head"><h2>سه تصمیم مهم قبل از رزرو</h2><p>بیشترین خرابکاری در سفر کوتاه ساردینیا از انتخاب اکتیویتی بد نیست؛ از برنامه‌ریزی جغرافیایی بد است.</p></div>
+        <div class="checklist">
+          <div class="check"><strong>فرودگاه را قطعی کنید</strong><span>Cagliari برای این برنامه لازم است. با پرواز Olbia، برنامه شمال را انتخاب کنید.</span></div>
+          <div class="check"><strong>روزهای قایق را جابه‌جاپذیر نگه دارید</strong><span>باد می‌تواند مسیر یا توقف‌ها را عوض کند؛ دو روز اول قایق را قفل نکنید.</span></div>
+          <div class="check"><strong>هر روز فقط یک اکتیویتی اصلی</strong><span>دو تور تمام‌روز پشت‌سرهم، سفر را به چک‌لیست تبدیل می‌کند.</span></div>
+          <div class="check"><strong>قایق کوچک را بر کشتی جمعی ترجیح دهید</strong><span>گران‌تر است، اما زمان شنا و کیفیت تجربه معمولاً بالاتر است.</span></div>
+          <div class="check"><strong>برای Tuerredda زود حرکت کنید</strong><span>در فصل شلوغ، دسترسی و ظرفیت می‌تواند محدود باشد.</span></div>
+          <div class="check"><strong>قیمت نهایی را با ارز خودتان ببینید</strong><span>GYG ممکن است دلار نشان دهد و Viator یورو؛ پرداخت نهایی را مقایسه کنید.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sources">
+      <div class="wrap sources">
+        <div class="section-head"><h2>منابع و محدودیت داده</h2><p>لیست‌ها پویا هستند و پلتفرم‌ها صدها نتیجه دارند. این سایت تمام نتایج بی‌کیفیت و تکراری را کپی نکرده؛ مجموعه‌ای از گزینه‌های پرتکرار، برتر و متنوع را استخراج و امتیازدهی کرده است.</p></div>
+        <p>صفحات مرجع: <a href="https://www.viator.com/Sardinia/d24293-ttd" target="_blank" rel="noopener">Viator Sardinia</a>، <a href="https://www.viator.com/Cagliari/d4229-ttd" target="_blank" rel="noopener">Viator Cagliari</a>، <a href="https://www.getyourguide.com/sardinia-l249/" target="_blank" rel="noopener">GetYourGuide Sardinia</a>، <a href="https://www.getyourguide.com/cagliari-l820/" target="_blank" rel="noopener">GetYourGuide Cagliari</a> و <a href="https://www.getyourguide.com/villasimius-l177798/" target="_blank" rel="noopener">GetYourGuide Villasimius</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="wrap foot-grid"><p>این برنامه بر اساس فرض ورود از Cagliari و سفر دو نفره ساخته شده است. با مشخص‌شدن تاریخ، ساعت پرواز، بودجه و محل هتل باید قیمت‌ها و ترتیب روزها دوباره نهایی شوند.</p><a class="btn btn-primary" href="#activities">بازگشت به مقایسه</a></div></footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="app.js"></script>
+</body>
+</html>
